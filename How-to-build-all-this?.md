@@ -46,7 +46,7 @@ So, what do you have to do. There are the things:
 The most important dependency is the spigot jar. 
 Look at this: https://github.com/Static-Interface/Sink-Plugins/blob/master/SinkLibrary/pom.xml 
 This is the pom.xml of the SinkLibrary project. Take a look at the dependencies. One of it says
-"<systemPath>${main.basedir}/libs/spigot-[number.number.number].jar</systemPath>".
+`"<systemPath>${main.basedir}/libs/spigot-[number.number.number].jar</systemPath>"`.
 This is the crucial part of what you are going to do.
 * Get the spigot build tools here: https://hub.spigotmc.org/jenkins/job/BuildTools/
 * Follow the instructions of the build tool 
