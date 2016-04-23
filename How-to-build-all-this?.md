@@ -1,7 +1,11 @@
 # How to build
+
 ## Windows
+
 ### What do I need?
+
 #### The Java Development Kit
+
 Building software means compiling. That means, you need a compiler.
 As for Java, this means you will need the Java Development Kit. You can get either
 The Oracle one: http://www.oracle.com/technetwork/java/javase/downloads/index.html
@@ -16,7 +20,9 @@ Install it. You may or may not want to set the `JAVA_HOME` variable. You do it l
 * As a value, put in the absolute path to your Java Development Kit (feel free to stop here and google what an absolute path is)
 * At this point, you will have to relog (i.e. log out of windows and log in again; And yes - you have to)
 * Well, you now have your Java Development Kit installed. Congratulations!
+
 #### Maven
+
 This project uses the wonderful Apache Maven project. This means:
 * No need to manage dependencies (yeah, like that's going to happen)
 * No need to take care of all that building and compile stuff (kinda happening)
@@ -34,7 +40,9 @@ So, what do you have to do. There are the things:
 * Click on the "Path" variable and click "Edit..."
 * Add a semicolon ( It's this: ; ) to the end of the value and paste the absolute path to the end of it.
 * Relog again (i.e. log out from windows and log in again)
+
 #### All the Dependencies
+
 The most important dependency is the spigot jar. 
 Look at this: https://github.com/Static-Interface/Sink-Plugins/blob/master/SinkLibrary/pom.xml 
 This is the pom.xml of the SinkLibrary project. Take a look at the dependencies. One of it says
@@ -44,6 +52,7 @@ This is the crucial part of what you are going to do.
 * Follow the instructions of the build tool 
 * Build the thing
 * Done.
+
 ### What now???
 * Download the source zip of this plugin [here](https://github.com/Static-Interface/Sink-Plugins/archive/master.zip)
 * Put it somewhere you want
@@ -58,7 +67,11 @@ This is the crucial part of what you are going to do.
 * If it does, enter `cd jars`
 * Enter `dir`
 * The lucky one of you now has all the jars from SinkLibrary over SinkIRC to SinkChat
+
 ## Linux
-### Soon to be
+
+Hopefully soon to be
+
 ## Max
-### Probably never to be
+
+Probably never to be
