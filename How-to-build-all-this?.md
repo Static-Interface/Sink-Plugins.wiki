@@ -14,7 +14,7 @@ Install it. You may or may not want to set the `JAVA_HOME` variable. You do it l
 * Press WINDOWS + PAUSE (The "System" frame should open)
 * Click on "Advanced System Settings"
 * Open the "Environment Variables" window
-* Add a new variable called JAVA_HOME
+* Add a new variable called `JAVA_HOME`
 * As a value, put in the absolute path to your Java Development Kit (feel free to stop here and google what an absolute path is)
 * At this point, you will have to relog (i.e. log out of windows and log in again; And yes - you have to)
 * Well, you now have your Java Development Kit installed. Congratulations!
@@ -44,7 +44,7 @@ So, what do you have to do. There are the things:
 The most important dependency is the spigot jar. 
 Look at this: https://github.com/Static-Interface/Sink-Plugins/blob/master/SinkLibrary/pom.xml 
 This is the pom.xml of the SinkLibrary project. Take a look at the dependencies. One of it says
-`"<systemPath>${main.basedir}/libs/spigot-[number.number.number].jar</systemPath>"`.
+`"<systemPath>${main.basedir}/libs/spigot-number.number.number.jar</systemPath>"`.
 This is the crucial part of what you are going to do.
 * Get the spigot build tools [here](https://hub.spigotmc.org/jenkins/job/BuildTools/)
 * Follow the instructions of the build tool 
@@ -58,6 +58,9 @@ This is the crucial part of what you are going to do.
 * Open the Command Line in that place (SHIFT + Right Click in the directory -> open CMD [or something])
 * Enter `dir`
 * There must be a `pom.xml`
+* Copy the previously created spigot.jar
+* Copy it to the libs subdirectory
+* Rename it to the `spigot-number.number.number.jar` you have created before
 * Execute `mvn clean compile package`
 * Wait for it to end
 * Hope for it to end with a Build Success
