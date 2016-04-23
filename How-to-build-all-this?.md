@@ -27,7 +27,7 @@ This project uses the wonderful Apache Maven project. This means:
 * No need to manage dependencies (yeah, like that's going to happen)
 * No need to take care of all that building and compile stuff (kinda happening)
 So, what do you have to do. There are the things:
-* Click this: https://maven.apache.org/download.cgi
+* Click [this](https://maven.apache.org/download.cgi)
 * Download the "Binary (zip/tar.gz) archive" - You don't want the source archive
 * Move the archive to some place where it can stay for a really long time.
 * Unpack the archive to that place
@@ -48,7 +48,7 @@ Look at this: https://github.com/Static-Interface/Sink-Plugins/blob/master/SinkL
 This is the pom.xml of the SinkLibrary project. Take a look at the dependencies. One of it says
 `"<systemPath>${main.basedir}/libs/spigot-[number.number.number].jar</systemPath>"`.
 This is the crucial part of what you are going to do.
-* Get the spigot build tools here: https://hub.spigotmc.org/jenkins/job/BuildTools/
+* Get the spigot build tools [here](https://hub.spigotmc.org/jenkins/job/BuildTools/)
 * Follow the instructions of the build tool 
 * Build the thing
 * Done.
