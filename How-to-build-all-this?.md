@@ -8,9 +8,13 @@
 
 Building software means compiling. That means, you need a compiler.
 As for Java, this means you will need the Java Development Kit. You can get either
+
 The Oracle one: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
 or
+
 The OpenJDK: http://openjdk.java.net/
+
 Which one you actually get doesn't really matter. It's more important to get _one and only one of them_.
 Install it. You may or may not want to set the `JAVA_HOME` variable. You do it like this:
 * Press WINDOWS + PAUSE (The "System" frame should open)
